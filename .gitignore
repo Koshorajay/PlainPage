@@ -10,3 +10,4 @@ firebase-debug.log
 
 # Raw and edited demo recordings (too large for git)
 video/
+public/downloads/
