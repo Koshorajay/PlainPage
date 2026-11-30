@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Notice of overdue payment (sample letter)</title>
+    <style>
+      :root {
+        --bg: #eef1f5;
+        --paper: #ffffff;
+        --ink: #1f2933;
+        --muted: #5f6b7a;
+        --brand: #1d3f72;
+        --line: #d9dee6;
+        --note-bg: #fff4d6;
+        --note-ink: #7a5300;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme='light']) {
+          --bg: #15191f;
+          --paper: #1e242c;
+          --ink: #e7eaee;
+          --muted: #a2acb8;
+          --brand: #8fb3ec;
+          --line: #333c47;
+          --note-bg: #3a2e10;
+          --note-ink: #f0c868;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      .sample-note {
+        background: var(--note-bg);
+        color: var(--note-ink);
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        text-align: center;
+        padding: 8px 16px;
+      }
+      .page {
+        max-width: 760px;
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+      .paper {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        box-shadow: 0 2px 14px rgb(0 0 0 / 0.08);
+        padding: 44px 56px 52px;
+      }
+      .letterhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        padding-bottom: 18px;
+        margin-bottom: 26px;
+        border-bottom: 3px solid var(--brand);
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      .brand {
+        color: var(--brand);
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      .brand small {
+        display: block;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 13px;
+        text-align: right;
+        line-height: 1.5;
+      }
+      h1 {
+        font-size: 22px;
+        margin: 0 0 22px;
+        color: var(--brand);
+      }
+      p {
+        margin: 0 0 16px;
+      }
+      .signoff {
+        margin: 28px 0 4px;
+      }
+      footer {
+        margin-top: 30px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        font-size: 12.5px;
+      }
+      @media (max-width: 620px) {
+        .page {
+          margin: 16px auto;
+        }
+        .paper {
+          padding: 26px 20px 32px;
+        }
+        .letterhead {
+          flex-direction: column;
+        }
+        .meta {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <aside class="sample-note" role="note">
+      Sample letter for the PlainPage demo. The bank, the person and every number on this page are made up.
+    </aside>
+
+    <div class="page">
+      <div class="paper">
+        <header class="letterhead">
+          <div class="brand">
+            Example Bank
+            <small>Card Services</small>
+          </div>
+          <div class="meta">
+            Ref: CC/OD/2026/1107<br />
+            1 November 2026
+          </div>
+        </header>
+
+        <main>
+          <article>
+            <h1>Notice of overdue payment</h1>
+
+            <p>Dear Mr. Ramesh Kumar,</p>
+
+            <p><strong>Re: Account No. 4021 7788 1290</strong></p>
+
+            <p>
+              We write to inform you that the minimum amount due of ₹2,450 on your credit card account, which fell due
+              on 15 October 2026, remains unpaid as of the date of this notice. Pursuant to the terms and conditions
+              governing your account, a late payment charge of ₹500 has been levied, and interest shall continue to
+              accrue on the outstanding balance at the prevailing rate of 3.5% per month.
+            </p>
+
+            <p>
+              You are hereby requested to remit the outstanding amount no later than 30 November 2026. Failure to do so
+              may result in the suspension of your card and the reporting of the default to credit information
+              companies, which may adversely affect your ability to obtain credit in future.
+            </p>
+
+            <p>
+              Should you be experiencing financial difficulty, you may request a repayment plan by contacting our
+              customer care helpline on 1800 555 0199 between 9:00 AM and 6:00 PM, Monday to Saturday, or by writing to
+              care@bank.example, quoting your customer ID CUST88213456. Kindly disregard this notice if payment has
+              already been made.
+            </p>
+
+            <p class="signoff">Yours sincerely,</p>
+            <p>Card Services Team</p>
+          </article>
+        </main>
+
+        <footer>
+          This is a fictional sample created to demonstrate PlainPage. It is not a real bank and not a real notice.
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

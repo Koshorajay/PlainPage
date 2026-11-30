@@ -4,7 +4,7 @@
  * connection. Only same-origin GET requests are cached; calls to Firebase
  * and Gemini are never intercepted.
  */
-const CACHE = 'plainpage-shell-v1';
+const CACHE = 'plainpage-shell-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -30,6 +30,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith('/__/')) return; // Firebase Hosting reserved paths (auth helpers)
+
+  // Other pages on the site (such as /demo/) are not the app: leave them alone.
+  if (request.mode === 'navigate' && url.pathname !== '/' && url.pathname !== '/index.html' && /\.[a-z0-9]+$/i.test(url.pathname)) return;
 
   // Pages: network first so updates arrive, cached shell when offline.
   if (request.mode === 'navigate') {
