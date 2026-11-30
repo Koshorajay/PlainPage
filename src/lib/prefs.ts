@@ -74,8 +74,10 @@ export function saveLocalPrefs(prefs: Prefs): void {
 }
 
 export const FONT_STACKS: Record<Prefs['font'], string> = {
-  atkinson: '"Atkinson Hyperlegible", system-ui, sans-serif',
-  lexend: '"Lexend", system-ui, sans-serif',
-  opendyslexic: '"OpenDyslexic", "Atkinson Hyperlegible", system-ui, sans-serif',
-  system: 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+  // Indian-script fonts are bundled and listed explicitly: Chrome does not always fall back
+  // to a Tamil font on its own, and Tamil letters then show as empty boxes.
+  atkinson: '"Atkinson Hyperlegible", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Telugu", system-ui, sans-serif',
+  lexend: '"Lexend", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Telugu", system-ui, sans-serif',
+  opendyslexic: '"OpenDyslexic", "Atkinson Hyperlegible", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Telugu", system-ui, sans-serif',
+  system: 'system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Telugu", sans-serif',
 };

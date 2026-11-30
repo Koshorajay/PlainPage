@@ -1,9 +1,9 @@
 /* PlainPage - calm, high-legibility interface. Themes are driven by [data-theme] on <html>. */
 
 :root {
-  --font-ui: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Lexend', 'Atkinson Hyperlegible', system-ui, sans-serif;
-  --reader-font: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-ui: 'Atkinson Hyperlegible', 'Noto Sans Tamil', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Telugu', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Lexend', 'Atkinson Hyperlegible', 'Noto Sans Tamil', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Telugu', system-ui, sans-serif;
+  --reader-font: 'Atkinson Hyperlegible', 'Noto Sans Tamil', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Telugu', system-ui, sans-serif;
 
   --radius: 16px;
   --radius-sm: 10px;
